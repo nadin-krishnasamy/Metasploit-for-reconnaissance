@@ -24,13 +24,16 @@ Open terminal and try execute some kali linux commands
 
 Find out the ip address of the attackers system
 ## OUTPUT:
+<img width="708" height="345" alt="image" src="https://github.com/user-attachments/assets/c153f5b4-4204-49b7-bd77-ccf08e2344ba" />
 
 
 Invoke msfconsole:
 ## OUTPUT:
+<img width="830" height="445" alt="image" src="https://github.com/user-attachments/assets/ae8f2398-2088-40c2-8778-c39a63290a64" />
 
 
 Type help or a question mark "?" to see the list of all available commands you can use inside msfconsole.
+<img width="1006" height="700" alt="image" src="https://github.com/user-attachments/assets/669de2c1-0bde-4f28-83ba-8996d2ecbe03" />
 
 
 
